@@ -1,7 +1,7 @@
 # 🌡️ Task 3 – Temperature Converter Web App
 
 A temperature conversion tool built with **HTML**, **CSS**, and **JavaScript**.  
-It supports instant conversions between **Celsius**, **Fahrenheit**, and **Kelvin** with a clean and responsive interface.
+It supports instant conversions between **Celsius**, and **Fahrenheit** with a clean and responsive interface.
 
 ---
 
